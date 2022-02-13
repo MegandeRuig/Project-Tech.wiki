@@ -1,1 +1,1 @@
-Wiki for Blok Tech | Megan de Ruig | Klass: 211 |
+Wiki for Blok Tech | Megan de Ruig | Klas: 211 |
