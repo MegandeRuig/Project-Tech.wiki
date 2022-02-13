@@ -2,7 +2,7 @@
 * [Ideas & Concept](https://github.com/MegandeRuig/Project-Tech/wiki/Ideas-&-Concept)
 * [Job Stories](https://github.com/MegandeRuig/Project-Tech/wiki/Job-Stories)
 * [Requirements](https://github.com/MegandeRuig/Project-Tech/wiki/Requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
+* [Interface](https://github.com/MegandeRuig/Project-Tech/wiki/Interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
 ## Configuration
