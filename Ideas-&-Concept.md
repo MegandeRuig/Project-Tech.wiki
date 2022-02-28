@@ -1,6 +1,4 @@
 ### Het idee
+De Valorant Matching app wordt ontworpen met als doel om de Valorant spelers gemakkelijker aan een 5 stack te helpen. De app zal geheel gemaakt worden in de style van de game. De app zal ervoor zorgen dat gebruikers met elkaar gematched worden op zowel rank, gespeelde agents, mic / geen mic als leeftijd. Hierdoor kunnen er meer geschikte 5 stacks ontstaan dan tijdens een willekeurige qeue in de game zelf.
 
-Voor dit project wil ik een app gaan maken waarin players van de game Valorant met elkaar gematched kunnen worden. Voor de betreffende game zijn er namelijk 5 players nodig om een vol team te krijgen en vaak hebben veel mensen dit aantal helaas niet. Daarom zou deze app spelers (met hetzelfde speelniveau) meer met elkaar in contact moeten brengen zodat er volle teams gevormd kunnen worden voordat de match gestart wordt.
-
-
-Zo kunnen spelers van te voren bij het maken van hun account invoeren welke leeftijd zij hebben, welke communicatie systemen zij gebruiken, welke agents zij spelen en welke rank ze zijn. Hierdoor kan de app spelers aan elkaar verbinden die bijvoorbeeld ongeveer dezelfde leeftijd hebben en dezelfde rank zijn.
+Voor dit project zal er 1 feature van deze app worden uitgewerkt. De betreffende feature is de "Account aanmaken" feature geworden. Door middel van deze feature kunnen gebruikers van de app in verschillende stappen hun account aanmaken. Tijdens dit proces wordt er aan de gebruiker gevraagd om verschillende vragen te beantwoorden zoals: Wat is je leeftijd?. Al deze informatie wordt verzameld in een database en op basis van de ingevulde criteria zullen de gebruikers met een andere feature van de app aan elkaar gematched worden.
