@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/MegandeRuig/Project-Tech/wiki/Job-Stories)
 * [Requirements](https://github.com/MegandeRuig/Project-Tech/wiki/Requirements)
 * [Interface](https://github.com/MegandeRuig/Project-Tech/wiki/Interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Design & Styling](https://github.com/MegandeRuig/Project-Tech/wiki/Design)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
