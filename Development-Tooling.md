@@ -1,5 +1,3 @@
-# Development Tooling
-
 Door de tijd heen zijn er veel verschillende tools ontstaan voor development. Sommige maken het werk gemakkelijker en andere maken het mooier/leuker. In het onderstaande onderzoek staat vermeld wat mijn persoonlijke keuzes zijn geweest voor de themes en settings in VSC en daarnaast ook welke extensies ik heb gekozen om mee te werken.
 
 ## Text Editor themes
