@@ -8,7 +8,7 @@
 ## Configuration
 * [Version Control](https://github.com/MegandeRuig/Project-Tech/wiki/Version-Control)
 * [Text Editor](https://github.com/MegandeRuig/Project-Tech/wiki/Text-Editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
+* [Development Tooling](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
