@@ -4,7 +4,7 @@ Om een goede app/website neer te zetten is het eerst van belang dat er een text 
 
 ### Nodepad ++
 
-Nodepadd ++ is een goede text editor voor beginners omdat het zo ongeveer elk bestand als een text bestand opent.  Verder slaat het automatisch de recent geopende en niet opgeslagen bestanden op. Ook maakt Nodepad ++ gebruik van een auto-complete functie die ervoor zorgt dat jouw geschreven code automatisch afgemaakt wordt.
+Nodepadd ++ is een goede text editor voor beginners omdat het zo ongeveer elk bestand als een text bestand opent. Verder slaat het automatisch de recent geopende en niet opgeslagen bestanden op. Ook maakt Nodepad ++ gebruik van een auto-complete functie die ervoor zorgt dat jouw geschreven code automatisch afgemaakt wordt.
 
 Maar naast al deze voordelen is er 1 groot nadeel, deze text editor kan alleen op windows gebruikt worden. En aangezien ikzelf gebruik maak van zowel een mac laptop (school) als een windows pc (thuis) viel deze editor dan ook snel af aangezien ik op beide apparaten er gebruik van wil kunnen maken.
 
@@ -22,9 +22,19 @@ In vergelijking met Brackets is Visual Studio Code echter moeilijker voor beginn
 
 ### Atom
 
-Atom is een text editor die beschikbaar is op alle platformen net zoals Visual Studio Code. Daarnaast staat Atom bekend om zijn vele customization opties. Dit zorgt ervoor dat de gebruiker gemakkelijk alles naar zijn/haar zin kan maken.
+Atom is een text editor die beschikbaar is op alle platformen net zoals Visual Studio Code. Daarnaast staat Atom bekend om zijn vele customisation opties. Dit zorgt ervoor dat de gebruiker gemakkelijk alles naar zijn/haar zin kan maken.
 
 Maar helaas is Atom niet een snelle/sterke text editor. Het programma heeft de nare gewoonte om trager te worden wanneer er grotere stukken code ingeladen worden. En daarom zal ik persoonlijk Atom liever niet gebruiken.
+
+| Kenmerken:       	| Nodepad++ 	| Brackets 	| Visual Studio Code 	| Atom  	|
+|------------------	|-----------	|----------	|--------------------	|-------	|
+| Windows          	| Ja        	| Ja       	| Ja                 	| Ja    	|
+| Mac              	| Nee       	| Ja       	| Ja                 	| Ja    	|
+| Live Preview     	| Nee       	| Ja       	| Nee                	| Nee   	|
+| Snelheid         	| Normaal   	| Normaal  	| Snel               	| Traag 	|
+| Autocomplete     	| Ja        	| Ja       	| Ja                 	| Ja    	|
+| Customisable     	| Nee       	| Deels    	| Ja                 	| Ja    	|
+| Voor gevorderden 	| Nee       	| Nee      	| Ja                 	| Ja    	|
 
 ## Uiteindelijke keuze
 
