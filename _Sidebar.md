@@ -8,9 +8,9 @@
 ## Configuration
 * [Version Control](https://github.com/MegandeRuig/Project-Tech/wiki/Version-Control)
 * [Text Editor](https://github.com/MegandeRuig/Project-Tech/wiki/Text-Editor)
-* [Development Tooling](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
+* [Development Tooling](https://github.com/MegandeRuig/Project-Tech/wiki/Development-Tooling)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
+* [Linters & Formatters](https://github.com/MegandeRuig/Project-Tech/wiki/Linters-&-Formatters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
