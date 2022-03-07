@@ -50,3 +50,7 @@ Formatters zijn middelen die ervoor zorgen dat de code overal hetzelfde format a
 ## Gekozen Formatter
 Na de research heb ik ervoor gekozen om gebruik te gaan maken van Editorconfig omdat voor mij persoonlijk deze formatter de duidelijkste beschrijving heeft en daarom voor mij het beste te begrijpen is. Ook zijn alle talen die ik gebruik beschikbaar voor deze formatter en is hij ook te downloaden voor Visual Studio Code.
 
+
+***
+
+
