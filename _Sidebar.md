@@ -11,7 +11,7 @@
 * [Development Tooling](https://github.com/MegandeRuig/Project-Tech/wiki/Development-Tooling)
 * [Coding standards](https://github.com/MegandeRuig/Project-Tech/wiki/Coding-Standards)
 * [Linters & Formatters](https://github.com/MegandeRuig/Project-Tech/wiki/Linters-&-Formatters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Deployment](https://github.com/MegandeRuig/Project-Tech/wiki/Deployment)
 ## Server-side
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
