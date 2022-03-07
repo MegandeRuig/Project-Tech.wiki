@@ -20,6 +20,9 @@ Een linter is een middel dat ervoor zorgt dat syntax errors gemakkelijker gedete
    | Consequente  code doorvoeren 	| Nee    	| Nee          	| Ja        	|
 
 
+## Gekozen Linters
+
+Na uitgebreid onderzoek te hebben gedaan heb ik ervoor gekozen om alle drie de bovenstaande editors te installeren. Hoewel Stylelint het beste uit de test komt met alle pluspunten in vergelijking met bijvoorbeeld Markdownlint heeft elke linter een eigen code taal waarop gefocussed wordt en daarom kan ik ze alle drie gebruiken. ESLint voor de JS, Markdownlint voor de Markdown in de wiki en Stylelint voor de css van het project.
 ***
 
 
