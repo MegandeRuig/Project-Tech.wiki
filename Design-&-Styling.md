@@ -4,5 +4,7 @@
 
 ### HTML / CSS Schermen
 
+Dit zijn de uiteindelijk ontworpen schermen met hierin de registreer en inlog functie voor de gebruiker.
+
 ![Screenshot (210)](https://user-images.githubusercontent.com/90252280/158883581-4ae21172-8a2b-4485-b9c4-24dfa3acc2fa.png)
 
