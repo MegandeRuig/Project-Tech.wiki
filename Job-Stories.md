@@ -8,4 +8,4 @@
 
 * Wanneer ik Valorant ga spelen wil ik met teammates spelen die in dezelfde leeftijdscategorie zitten zodat ik gemakkelijker kan communiceren met deze teammates.
 
-* Wanneer ik Valorant ga spelen wil ik medespelers hebben die	gelijkwaardige communicatie middelen hebben zodat ik de game goed kan spelen met normale communicatie.
+* Wanneer ik Valorant ga spelen wil ik de vrienden waarmee ik al ga spelen gemakkelijk kunnen opzoeken in het systeem voordat er random spelers aan het team toegevoegd zullen worden
