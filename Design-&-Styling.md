@@ -2,6 +2,7 @@
 
 <img width="671" alt="image" src="https://user-images.githubusercontent.com/90252280/153858268-a83b682b-ed96-4c0e-801a-46af2c22173c.png">
 
-### Design Schermen
-
 ### HTML / CSS Schermen
+
+![Screenshot (210)](https://user-images.githubusercontent.com/90252280/158883581-4ae21172-8a2b-4485-b9c4-24dfa3acc2fa.png)
+
