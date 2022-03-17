@@ -24,3 +24,7 @@
 
 5. * Een functie in de app waar microfoons gedetecteerd kunnen worden zodat de app players kan sorteren in 2 categorieën wel mic/geen mic.
 
+***
+
+6. * Een simpel account systeem waarbij de spelers zowel op username als op email gevonden kunnen worden.
+
