@@ -16,7 +16,7 @@
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
 ## Client-side
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [Component]https://github.com/MegandeRuig/Project-Tech/wiki/Component
 
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
