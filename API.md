@@ -1,0 +1,3 @@
+## Web API
+
+In deze feature wordt gebruik gemaakt van een Web API. Er is voor gekozen om de Fullscreen API te gebruiken. Deze API kan gebruikt worden door de gebruiker wanneer zij/hij op de homepage terecht komt. Hier is een fullscreen button waarmee de gebruiker gemakkelijk naar fullscreen mode gaat om de app nog beter te kunnen bekijken zonder afleiding van andere tabbladen. Indien de gebruiker weer uit fullscreen wil kan hij/zij de esc button op het toetsenbord gebruiken. 
